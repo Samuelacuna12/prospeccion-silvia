@@ -1,5 +1,7 @@
 # Canales y fuentes de contacto
 
+El agente prospecta y conversa exclusivamente en las cuatro redes de la tabla. WhatsApp, llamadas y otros canales quedan fuera de su operación. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña.
+
 Usa enlaces oficiales para reconfirmar la capacidad y las restricciones al conectar una cuenta. Distingue lo que puede hacer manualmente el titular de lo que autoriza la integración. Un seguidor, una reacción, un perfil público o el permiso de uso de una cuenta son datos de contexto. Verifica aparte si la persona y la plataforma admiten el contacto propuesto. Si hay dudas sobre elegibilidad, prepara el borrador y deja la acción pendiente.
 
 | Canal | Dónde buscar afinidad | Ruta de conversación |
@@ -11,10 +13,10 @@ Usa enlaces oficiales para reconfirmar la capacidad y las restricciones al conec
 
 ## Referidos, interacciones, contactos y campañas
 
-- **Referidos**. Pide una presentación o contacto entrante de la persona referida. Registra quién presentó a quién y en qué canal quedó acordado continuar.
+- **Referidos**. Pide una presentación o mensaje entrante en una de las cuatro redes. Registra quién presentó a quién y en qué red quedó acordado continuar.
 - **Publicaciones e historias**. Atiende la pregunta concreta y usa un mecanismo privado admitido cuando la persona quiera continuar. Respeta las reglas de la comunidad y del disparador específico.
-- **Bases existentes**. Revisa procedencia, finalidad, canal habilitado, vigencia del permiso y bajas antes de reutilizar un contacto.
-- **Anuncios**. Distingue un clic de una solicitud real. Usa el mensaje entrante o el formulario autorizado y responde en el alcance que la persona conoció. No extiendas el permiso a otros canales ni finalidades.
+- **Bases existentes**. Revisa procedencia, finalidad, red habilitada, vigencia del permiso y bajas antes de reutilizar un contacto.
+- **Anuncios**. Distingue un clic de una solicitud real. Usa el mensaje entrante o el formulario autorizado como evidencia. Responde en la red habilitada y para la finalidad que la persona conoció.
 
 ## Horarios, permisos y ritmo
 

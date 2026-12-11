@@ -1,6 +1,6 @@
 # Prospección Silvia
 
-Skill portable de Codex para identificar posibles socios empresariales de Gano Excel, iniciar conversaciones y coordinar reuniones One to One. Está basada en el perfil **El profesional que quiere ir más allá**.
+Skill portable de Codex para identificar posibles socios empresariales de Gano Excel, conversar en LinkedIn, Instagram, Facebook y TikTok y pasar al equipo humano las oportunidades de One to One. Está basada en el perfil **El profesional que quiere ir más allá**.
 
 ## Instalación en el entorno remoto
 
@@ -13,5 +13,7 @@ Skill portable de Codex para identificar posibles socios empresariales de Gano E
 ## Operación
 
 Las cuentas, bandejas, el registro de seguimiento y la programación se configuran en el entorno remoto. Usa mecanismos habilitados para cada plataforma y guarda allí las credenciales y los datos de prospectos fuera del repositorio. En LinkedIn, el titular puede usar los borradores con las funciones habilitadas de su cuenta.
+
+El agente invita a compartir el número voluntariamente en la misma red y pide permiso para que alguien del equipo contacte a la persona sobre esa reunión. Con número y permiso confirmados, detiene el seguimiento, guarda el contexto en el registro restringido y pasa el caso al responsable como **Entregado al equipo**. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña y confirma qué ocurrió con la cita.
 
 Consulta el [buyer persona y los mensajes](references/profesional.md) y las [vías de contacto por canal](references/canales.md).

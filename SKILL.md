@@ -1,19 +1,20 @@
 ---
 name: prospeccion-silvia
-description: Prospectar posibles socios empresariales para Gano Excel y agendar reuniones One to One con el perfil El profesional que quiere ir más allá. Usar para seleccionar y calificar profesionales con interés en un negocio paralelo, redactar mensajes por red y organizar el seguimiento.
+description: Prospectar y calificar posibles socios empresariales para Gano Excel con el perfil El profesional que quiere ir más allá. Usar en LinkedIn, Instagram, Facebook y TikTok para conversar y derivar interesados al equipo humano para un One to One.
 ---
 
 # Prospección Silvia
 
-Usa [El profesional que quiere ir más allá](references/profesional.md) para identificar posibles socios, adaptar la apertura, responder dudas y calificar la reunión. Usa [canales y fuentes de contacto](references/canales.md) para elegir una vía habilitada en LinkedIn, Instagram, Facebook o TikTok. La campaña tiene como indicador principal las reuniones One to One calificadas y realizadas.
+Usa [El profesional que quiere ir más allá](references/profesional.md) para identificar posibles socios, adaptar la apertura y responder dudas. Haz toda la prospección y conversación del agente en LinkedIn, Instagram, Facebook o TikTok, según las [vías habilitadas de cada red](references/canales.md). La campaña tiene como indicador principal las reuniones One to One calificadas y realizadas.
 
 ## Calificar y conversar
 
 1. Empieza por Bucaramanga. Amplía a otras ciudades de Colombia y a mercados internacionales cuando estén definidos y habilitados para la campaña. Registra ubicación declarada, señal de afinidad y fuente. Prioriza profesionales activos que hayan manifestado interés en construir algo propio, diversificar o desarrollar habilidades de negocio.
 2. Registra el perfil y su historial antes de preparar el contacto. Usa un identificador estable y cruza redes o cuentas únicamente cuando haya evidencia de identidad coincidente. Comprueba que el remitente está autorizado, el mecanismo de contacto está habilitado y el hilo admite la acción. Deja el mensaje para el titular si el envío se hace manualmente.
 3. Abre en español colombiano con una observación que puedas respaldar, quién escribe, el propósito empresarial y una pregunta sencilla. Adapta el ángulo al interés declarado de la persona. Si duda sobre actividades, inversión o compensación, responde con información del proyecto que esté vigente y verificada. Escala lo que siga abierto y acláralo antes de insistir en coordinar.
-4. Cuando haya afinidad declarada y la persona quiera conocer la propuesta de Gano Excel, plantea un One to One para revisar qué implica participar. Confirma qué canal prefiere. Solicita teléfono si elige llamada o WhatsApp y limita su uso a la coordinación acordada. Si elige continuar en el chat, coordina por ese canal.
-5. Acuerda la cita con horarios reales del anfitrión. Registra fecha, zona horaria y canal. Confirma y registra asistencia con el responsable. Ante rechazo, baja o bloqueo por la persona, cierra el contacto y cancela sus seguimientos en todas las redes del piloto. Si hay incertidumbre sobre el resultado de un envío, revisa el historial antes de reintentar.
+4. Cuando haya afinidad declarada y la persona quiera conocer la propuesta de Gano Excel, plantea un One to One. En el mismo hilo, ofrece continuar por ahí o pide que comparta voluntariamente su número y confirme si autoriza a una persona del equipo a contactarla para coordinar esa reunión. Si compartió el número sin un permiso específico, deja el permiso pendiente y acláralo en el hilo. Si prefiere continuar en la red, mantén la conversación ahí y deja de pedirle el número.
+5. Al verificar el número y el permiso, detén los automatismos y seguimientos de esa persona en todas las redes del piloto. Guarda ambos con acceso restringido, asigna el caso al responsable humano y transfiere la red de origen, el hilo, la afinidad, las dudas pendientes y la evidencia del permiso. Marca **Entregado al equipo** al confirmar la transferencia. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña. Actualiza la fecha, el canal y el resultado de la cita según la evidencia del responsable.
+6. Ante rechazo, baja o bloqueo por la persona, cierra el contacto y cancela sus seguimientos en todas las redes del piloto. Si hay incertidumbre sobre el resultado de un envío, revisa el historial antes de reintentar.
 
 ## Operación remota
 
@@ -23,4 +24,4 @@ Usa [El profesional que quiere ir más allá](references/profesional.md) para id
 
 ## Registro y resultados
 
-Por persona, guarda fuente, segmentación por afinidad, estado, fecha del último movimiento, consentimiento cuando aplique y próximo paso. Distingue borrador, envío confirmado, respuesta, afinidad confirmada, teléfono autorizado, cita agendada, confirmada y realizada. Los criterios específicos del perfil definen la calificación. Reporta resultados por canal y ángulo de apertura. Las reuniones calificadas y efectivamente realizadas son el indicador principal.
+Por persona, guarda fuente, segmentación por afinidad, estado, fecha del último movimiento, consentimiento cuando aplique y próximo paso. Distingue borrador, envío confirmado, respuesta, afinidad confirmada, permiso pendiente, **Entregado al equipo**, y cita agendada, confirmada o realizada según lo reportado por el equipo. Los criterios específicos del perfil definen la calificación. Reporta resultados por canal y ángulo de apertura. Las reuniones calificadas y efectivamente realizadas son el indicador principal.

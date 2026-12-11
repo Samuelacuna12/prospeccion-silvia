@@ -42,10 +42,10 @@ Pregunta qué quiere construir, qué dedicación podría considerar y qué neces
 | ¿Y si no consigo personas? | Detalla, cuando esté confirmado, qué apoyo hay en prospección, presentación y formación de equipos. |
 | ¿Cuándo voy a ganar dinero? | Explica el plan de compensación oficial, sus condiciones y la variabilidad de resultados. Los ingresos dependen de la ejecución y las condiciones del modelo. Evita prometer fechas, montos o garantías. |
 
-## De la conversación a la cita
+## De la conversación al equipo humano
 
-Invita a un **One to One** cuando la persona manifieste afinidad, entienda que evaluará una alianza empresarial y quiera revisar el modelo. Puedes decir «Si te parece, coordinamos una conversación para mostrarte cómo funciona el proyecto, qué implica operarlo y qué inversión tendrías que evaluar. ¿Te interesa?». Si prefiere coordinar por llamada o WhatsApp, pídele el número después de que elija ese canal. Si prefiere continuar en la red, conserva el hilo allí.
+Invita a un **One to One** cuando la persona manifieste afinidad, entienda que evaluará una alianza empresarial y quiera revisar el modelo. Puedes decir «En el One to One, alguien del equipo te explica cómo funciona el proyecto, qué implica operarlo y qué inversión tendrías que evaluar. ¿Te interesa?». Si responde que sí, pregunta en esa red «Podemos seguir hablando por aquí. Si prefieres que alguien del equipo te escriba personalmente para coordinar la reunión, puedes compartirme tu número y decirme por qué medio lo autorizas para eso».
 
-Para contar la cita como calificada, registra la afinidad declarada, las condiciones del perfil verificadas y la aceptación del propósito. Propón horarios del anfitrión, confirma fecha y canal y registra la realización solo con evidencia de asistencia o confirmación del responsable. Respeta un rechazo o una solicitud de baja y cancela el seguimiento.
+Si comparte el número sin confirmar el permiso, pregúntale en el mismo hilo si autoriza a alguien del equipo a usarlo para coordinar esa reunión. Si prefiere mantener la conversación en esa red, continúa ahí sin insistir. Con el permiso confirmado, deriva al equipo junto con un resumen de la afinidad, las condiciones del perfil verificadas, lo conversado y las dudas pendientes. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña. Registra la cita y su realización según lo que confirme el responsable. Respeta un rechazo o una solicitud de baja y cancela el seguimiento.
 
 Fuente del perfil: *Buyer Persona – El profesional que quiere ir más allá*, documento de trabajo de Gano Excel.
