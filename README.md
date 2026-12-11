@@ -10,10 +10,8 @@ Skill portable de Codex para identificar posibles socios empresariales de Gano E
 
 > Usa $prospeccion-silvia en modo borrador. Evalúa dos casos ficticios. Daniela publica en LinkedIn que está explorando una línea de negocio paralela a su trabajo en Bucaramanga. Mateo pregunta por el costo inicial al responder una historia de Instagram. Para Daniela, redacta una apertura pertinente. Para Mateo, prepara una respuesta únicamente con la información confirmada.
 
-## Operación
+## Guías
 
-Las cuentas, bandejas, el registro de seguimiento y la programación se configuran en el entorno remoto. Usa mecanismos habilitados para cada plataforma y guarda allí las credenciales y los datos de prospectos fuera del repositorio. En LinkedIn, el titular puede usar los borradores con las funciones habilitadas de su cuenta.
-
-El agente invita a compartir el número voluntariamente en la misma red y pide permiso para que alguien del equipo contacte a la persona sobre esa reunión. Con número y permiso confirmados, detiene el seguimiento, guarda el contexto en el registro restringido y pasa el caso al responsable como **Entregado al equipo**. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña y confirma qué ocurrió con la cita.
-
-Consulta el [buyer persona y los mensajes](references/profesional.md) y las [vías de contacto por canal](references/canales.md).
+- [Flujo común de operación](references/operacion.md). Evidencia, conversación, permiso, entrega al equipo y medición.
+- [Canales habilitados](references/canales.md). Vías de contacto, restricciones de plataforma y jornada.
+- [El profesional que quiere ir más allá](references/profesional.md). Perfil de socios de Gano Excel, señales, mensajes y objeciones antes de la One to One.
